@@ -19,6 +19,16 @@ Cache third party packages in a local repository.
 * Delete all the old tests with are required for the present pipeline
 * Using of fresh images 
 
+3.Imagine you have the possibility to ask software engineers to develop tools for
+you that will increase your productivity as full-stack QA, please describe to them
+your requirements
+Requirements are:
+* Most the test suites should be automated 
+* Tool should have bug tracking running in the background
+* There should be breakpoint to indicate the error but should not stop the automation 
+* Reporting should be included
+* Project lifecycle, dashboards should be present making it easy to visualize the project health
+* Tracking mechanism should be available like who is access the libraries 
 
 
 
