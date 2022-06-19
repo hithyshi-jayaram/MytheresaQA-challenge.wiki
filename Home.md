@@ -47,3 +47,7 @@ Requirements are:
 * Verify the timeout functionality of the login session
 *  Verify if the login page fits the mobile screen. The user should not have to scroll the screen.
 
+2.What would you automate and at which layer of the testing pyramid will you place
+it?
+If we consider the above scenario we do automation for the input fields by giving different combinations of password and username and also for the positive test case. This layer can be placed once we open the link or browser of that particular application which is in the initial stage
+
