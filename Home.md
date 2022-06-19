@@ -32,3 +32,18 @@ Requirements are:
 
 
 ### Test Case Challenge
+* Verify if a user can log in with a valid username and password.
+* Verify if a user cannot log in with an invalid username or password. Check permutation and combinations of this.
+* Verify the login button click, on successful positive result the it should be redirect to main screen of the app.
+* Verify if the data in password field is either visible as asterisk or bullet signs
+* Verify if a user is able to login with a new password only after he/she has changed the password.
+* Verify if the login page allows to log in simultaneously with different credentials in a different browser.
+* Verify if the font, text color, and color coding of the Login page is as per the standard.
+* Verify the login page and all its controls in different browsers
+* Verify the time taken to log in with a valid username and password.
+* Verify if a user cannot enter the characters more than the specified range in each field (Username and Password) -Positive test
+* Verify if a user cannot enter the characters more than the specified range in each field (Username and Password)- Negative Test
+* Verify the login page by pressing ‘Back button’ of the browser. It should not allow you to enter into the system once you log out
+* Verify the timeout functionality of the login session
+*  Verify if the login page fits the mobile screen. The user should not have to scroll the screen.
+
